@@ -1,0 +1,415 @@
+✅ 1. Define Machine Learning with advantages, disadvantages & applications.
+Definition (Simple & Clear):
+
+Machine Learning (ML) is a branch of Artificial Intelligence where computers learn from data and make decisions without being explicitly programmed.
+You give data → the model finds patterns → it predicts outputs.
+
+Advantages:
+
+Automates tasks – once trained, it works automatically.
+
+Improves accuracy – machines learn from past data.
+
+Can handle large data better than humans.
+
+Identifies patterns that are difficult for humans to notice.
+
+Used in real-time systems (fraud detection, navigation, etc.).
+
+Disadvantages:
+
+Needs a lot of data to learn.
+
+Training is time-consuming and expensive.
+
+Models may be biased if data is biased.
+
+Difficult to explain why a model predicted something (black-box).
+
+Needs skilled people to design models.
+
+Applications:
+
+Healthcare: disease prediction
+
+Banking: fraud detection
+
+E-commerce: recommendation systems (Amazon, Netflix)
+
+Self-driving cars
+
+Speech assistants: Alexa, Siri
+
+Image recognition (face unlock)
+
+✅ 2. What are the main issues in Machine Learning?
+
+Insufficient data
+
+Poor-quality data (missing values, noise)
+
+Overfitting – model works only on training data
+
+Underfitting – model is too simple
+
+Choosing the right model
+
+Parameter tuning
+
+High computational cost
+
+Bias and fairness issues
+
+Data privacy and security
+
+✅ 3. Types of Machine Learning – Explain all
+
+There are three main types:
+
+A. Supervised Learning
+
+Data has input + output label.
+
+Model learns “mapping” between them.
+
+Used for prediction.
+
+Examples:
+
+Classification (spam/not spam)
+
+Regression (house price prediction)
+
+B. Unsupervised Learning
+
+Data has input only, no labels.
+
+Model finds hidden patterns.
+
+Examples:
+
+Clustering (grouping customers)
+
+Dimensionality reduction (PCA)
+
+C. Reinforcement Learning
+
+Model learns by trial and error.
+
+Gets rewards for good actions.
+
+Examples:
+
+Game playing (Chess, Go)
+
+Robots learning to walk
+
+Self-driving cars
+
+✅ 4. Classification vs Clustering
+Classification (Supervised):
+
+Data has labels.
+
+Task: assign an item to a category.
+
+Example: Email → spam or not spam.
+
+Clustering (Unsupervised):
+
+No labels.
+
+Task: group similar items.
+
+Example: Customer segmentation.
+
+✅ 5. Steps in Machine Learning Application
+
+Define the problem
+
+Collect data
+
+Clean data
+
+Split into train/test sets
+
+Choose algorithm
+
+Train the model
+
+Validate model
+
+Tune parameters
+
+Test model
+
+Deploy
+
+Monitor performance
+
+✅ 6. Training, Testing & Validation datasets
+Training Set:
+
+Used to teach the model.
+
+Biggest portion of data.
+
+Validation Set:
+
+Used to tune parameters and prevent overfitting.
+
+Test Set:
+
+Used at the end to check real-world accuracy.
+
+✅ 7. What is Cross-Validation?
+
+Cross-validation divides the data into k parts (folds) and trains the model k times, each time using a different fold for testing.
+
+It helps:
+✔ Reduce overfitting
+✔ Improve accuracy
+✔ Use data effectively
+Common type: K-Fold Cross Validation
+
+✅ 8. Overfitting & Underfitting
+Overfitting:
+
+Model learns training data too well, including noise.
+
+Performs badly on test data.
+
+Underfitting:
+
+Model is too simple.
+
+Fails to learn patterns from data.
+
+✅ 9. Performance Measures of ML Model
+
+Accuracy
+
+Precision
+
+Recall
+
+F1-score
+
+Specificity
+
+R² score (regression)
+
+Mean Squared Error (MSE)
+
+Confusion Matrix
+
+✅ 10. Define Recall, Precision, R², Accuracy, Specificity
+Accuracy:
+
+Correct predictions / Total predictions.
+
+Precision:
+
+Out of all predicted positives, how many are correct?
+TP / (TP + FP)
+
+Recall (Sensitivity):
+
+Out of all actual positives, how many did we detect?
+TP / (TP + FN)
+
+Specificity:
+
+How many actual negatives were correctly predicted?
+TN / (TN + FP)
+
+R² Score: (Regression)
+
+How well the model fits the data.
+Higher R² → better model.
+
+✅ 11. F1 Score
+
+F1 Score = harmonic mean of precision and recall.
+
+Used when:
+
+Classes are imbalanced.
+
+Precision and recall both matter.
+
+Example: fraud detection.
+
+✅ 12. Training Set & Test Set + How Much to Use?
+Training Set
+
+Used to train model.
+
+Test Set
+
+Used to evaluate final performance.
+
+Common Split:
+
+Training: 70%
+
+Validation: 15%
+
+Test: 15%
+
+Or
+
+80 / 20 split
+
+✅ 13. Handling Missing/Corrupted Data
+
+Remove rows
+
+Fill (impute) missing values
+
+Mean
+
+Median
+
+Mode
+
+Use algorithms that handle missing data
+
+Replace with model-predicted values
+
+Treat missing as a separate category
+
+✅ 14. Confusion Matrix
+
+A confusion matrix is a 2×2 table showing predictions vs actual results.
+
+	Predicted Positive	Predicted Negative
+Actual Pos	True Positive (TP)	False Negative (FN)
+Actual Neg	False Positive (FP)	True Negative (TN)
+
+Used to calculate accuracy, precision, recall, F1.
+
+✅ 15. Difference Between Machine Learning and Deep Learning
+Machine Learning
+
+Works with structured data
+
+Algorithms: SVM, Decision Tree
+
+Requires feature engineering
+
+Faster training
+
+Deep Learning
+
+Uses neural networks
+
+Works with images/audio/text
+
+Automatically extracts features
+
+Needs huge data & GPU
+
+Slower training
+
+✅ 16. Ridge, Lasso, ElasticNet
+Ridge Regression
+
+Adds L2 regularization
+
+Shrinks coefficients but never makes them zero
+
+Good for multicollinearity
+
+Lasso Regression
+
+Adds L1 regularization
+
+Can make coefficients zero (feature selection)
+
+ElasticNet
+
+Combination of L1 + L2
+
+Balanced feature selection + stability
+
+✅ 17. Naïve Bayes Algorithm
+
+Works on Bayes Theorem
+
+Assumes all features are independent
+
+Very fast & works well with text (spam detection)
+
+Used for:
+
+Email filtering
+
+Sentiment analysis
+
+Document classification
+
+✅ 18. Decision Tree, SVM, KNN
+Decision Tree:
+
+Tree-like structure
+
+Splits data using conditions
+
+Easy to understand
+
+Can overfit
+
+SVM (Support Vector Machine):
+
+Finds best boundary separating classes
+
+Good for high-dimensional data
+
+Works well even with small datasets
+
+KNN (K-Nearest Neighbors):
+
+Lazy learner
+
+Classifies based on nearest neighbours
+
+Simple but slow for large data
+
+✅ 19. Linear & Multiple Linear Regression
+Linear Regression:
+
+One input (X)
+
+Predict continuous output (Y)
+
+Equation:
+Y = mX + c
+
+Multiple Linear Regression:
+
+More than one input variable
+
+Example: predicting house price using size, location, age
+
+✅ 20. PCA (Principal Component Analysis)
+
+PCA is a dimensionality reduction technique.
+
+It:
+
+Reduces number of features
+
+Keeps only the most important patterns
+
+Removes noise
+
+Makes model faster and simpler
+
+Used in:
+
+Image compression
+
+Visualization
+
+Speeding up ML models
